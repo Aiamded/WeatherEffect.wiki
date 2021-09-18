@@ -16,12 +16,19 @@
 > List of biomes to let the modules run when player is in the specified biomes. You can press F3 in game and see the biome name. 
 
 > Example: overworld:frozen_redwood_forest.
-## Particles
+## particle:
+> This is the particle module for this effect name. As states above we have sandstorm.
 ### enabled: true
+> Whether to turn on this module?
 ### blockabovecheck: true
+> Check if there's a non-empty (impassable) block.
 ### aircheck: true
+> Whether to check whether particles spawning is inside a material specified below
 ### blocktypes:
   - AIR
+> Particles can spawn in AIR, if you want it to spawn from leaves and create a falling blossom effect you can set it to leaves block.
+
+> List of materials click this link [Materials Name](https://papermc.io/javadocs/paper/1.17/org/bukkit/Material.html)
 ### types:
   - FALLING_DUST
 ### particledata: SAND
