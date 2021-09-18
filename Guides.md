@@ -21,7 +21,7 @@
 ### enabled: true
 > Whether to turn on this module?
 ### blockabovecheck: true
-> Check if there's a non-empty (impassable) block.
+> Check if there's a non-empty (impassable) block. Wouldn't want to get to have sand particles inside your house... Just Saying!
 ### aircheck: true
 > Whether to check whether particles spawning is inside a material specified below
 ### blocktypes:
@@ -39,24 +39,45 @@
 
 > Leave it empty if you do use other particle types.
 ### delta-x: 2
+> [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
 ### delta-y: 2
+> [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
 ### delta-z: 2
+> [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
 ### speed: 0
+> [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
 ### count: 4
+> [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
 ### radius: 5
 ### force: true
+> [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
 ### chances: 100
+> Chance of whether the particle spawn. Depending on skylight level 0-15. If skylight level is 15 and chance 100 the particle will spawn. Lower light level will decrease the chance by 1/15. 
 
+> Only works when `aircheck: false`
+
+## effect:
+> This is the effect module for this effect name. As states above we have sandstorm.
 ### enabled: true
+> Wether to enable this module
 ### blockabovecheck: true
+> Check if there's a non-empty (impassable) block. Wouldn't want to get freezing inside your warm house... Would you?
 ### types:
   - 2
   - 15
+> This is potion effect id you can find them [here.](https://mcreator.net/wiki/potion-effect-ids)
+
+> It will randomly select from the list.
 ### duration: 60
+> Self-Explainatory, effect duration...
 ### amplifier: 1
+> Self-Explainatory, amplifier...
 ### isambient: false
+> Just turn this off...
 ### effectparticle: false
+> Whether the potion effect given to player show its particle?
 ### chance: 100
+> Chance of players getting this effect.
 
 ### enabled: true
 ### blockabovecheck: true
