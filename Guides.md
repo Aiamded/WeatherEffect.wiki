@@ -139,6 +139,10 @@
   - AIR
   - CAVE_AIR
 > These materials inside this list will be counted as valid blocks for aircheck.
+
+> You can set COB_WEB if you want entities to spawn inside the cobweb. 
+
+> Or for Drowns you can put WATER into the blocktypes. So it can spawn inside the water only.
 ### radius: 10
 > Spawning radius from the current player location.
 ### chance: 1
