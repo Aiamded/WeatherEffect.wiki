@@ -50,10 +50,10 @@
 > [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
 ### count: 4
 > [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
-### radius: 5
-> Random spawn particles within radius from the player location. In this example 5 blocks.
 ### force: true
 > [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
+### radius: 5
+> Random spawn particles within radius from the player location. In this example 5 blocks.
 ### chances: 100
 > Chance of whether the particle spawn. Depending on skylight level 0-15. If skylight level is 15 and chance 100 the particle will spawn. Lower light level will decrease the chance by 1/15. 
 
