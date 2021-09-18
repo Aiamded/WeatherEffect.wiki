@@ -31,7 +31,13 @@
 > List of materials click this link [Materials Name](https://papermc.io/javadocs/paper/1.17/org/bukkit/Material.html)
 ### types:
   - FALLING_DUST
+> Particles type you can find use this [particles name](https://papermc.io/javadocs/paper/1.17/org/bukkit/Particle.html)as your reference.
 ### particledata: SAND
+> Extra Particle Data, use for particles like DUST, FALLING_DUST, VIBRATION, COLOR_TRANSITIION_DUST.
+
+> Confirmed working with FALLING_DUST. For its particledata is [Materials Name](https://papermc.io/javadocs/paper/1.17/org/bukkit/Material.html).
+
+> Leave it empty if you do use other particle types.
 ### delta-x: 2
 ### delta-y: 2
 ### delta-z: 2
