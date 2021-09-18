@@ -29,7 +29,7 @@
 > Particles can spawn in AIR, if you want it to spawn from leaves and create a falling blossom effect you can set it to leaves block.
 
 > List of materials click this link [Materials Name](https://papermc.io/javadocs/paper/1.17/org/bukkit/Material.html)
-### type: FALLING_DUST
+### name: FALLING_DUST
 > Particles type you can find use this [particles name](https://papermc.io/javadocs/paper/1.17/org/bukkit/Particle.html)as your reference.
 ### particledata: SAND
 > Extra Particle Data, use for particles like DUST, FALLING_DUST, VIBRATION, COLOR_TRANSITIION_DUST.
