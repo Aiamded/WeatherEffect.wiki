@@ -49,6 +49,7 @@
 ### count: 4
 > [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
 ### radius: 5
+> Random spawn particles within radius from the player location. In this example 5 blocks.
 ### force: true
 > [Particle Wiki](https://minecraft.fandom.com/wiki/Commands/particle#Arguments)
 ### chances: 100
@@ -79,36 +80,66 @@
 ### chance: 100
 > Chance of players getting this effect.
 
+## sound:
+> Sound module for this effect name. As states above we have sandstorm.
 ### enabled: true
+> Whether to enable this module.
 ### blockabovecheck: true
+> Check if there's a non-empty (impassable) block. Wouldn't want to hear wind sound inside your house.
 ### name: ENTITY_HORSE_BREATHE
+> Sound name you can find list [here.](https://papermc.io/javadocs/paper/1.17/org/bukkit/Sound.html)
 ### pitch: 0.25
+> This is how fast or slow the sound plays at. So 1 is normal, 2 is twice faster. lower will be slower.
 ### radius: 15
+> At how many radius will the sound play at a random location from the player.
 ### volume: 0.2
+> How loud you want that sound to be...
 ### chance: 50
-
+> Whether playing sound succeed or not.
+## summon:
+> Summoning Entities module for this effect name. As states above we have sandstorm.
 ### enabled: false
+> Wether to enable this module or not.
 ### blockabovecheck: true
 ### entities-spawned-loggings: true
 ### entities:
   - ZOMBIE
   - SKELETON
+> List of entities from which the module will randomly select from.
+
+> You can find the name of the entities [here.](https://papermc.io/javadocs/paper/1.17/org/bukkit/entity/EntityType.html)
 ### NBT:
+> Not enabled from config yet but you still need NBT API plugin to use this plugin.
   ### CanPickUpLoot:
+> Example not yet implemented yet. Exist in config but does nothing and safely can be removed.
     ### data: 1
+> Example not yet implemented yet. Exist in config but does nothing and safely can be removed.
     ### datatype: int
+> Example not yet implemented yet. Exist in config but does nothing and safely can be removed.
   ### NoAi: 0
+> Example not yet implemented yet. Exist in config but does nothing and safely can be removed.
+
 ### groundcheck:
+> Should Entity Spawning find a ground to spawn at?
   ### enabled: true
+> If ground checking should be enabled or not.
   ### depth: 10
+> It select a random location within player radius. And from that location at how many blocks below should it find a ground?
 ### groundtypes:
   - SAND
   - RED_SAND
+> What kind of material the entities can spawn on.
 ### aircheck:
+> Whether to check for specified blocks above the location when it successfully finds a ground.
   ### enabled: true
+> Whether checking for air is enabled.
   ### height: 5
+> At how many blocks it needs to check above for materials specified below.
 ### blocktypes:
   - AIR
   - CAVE_AIR
+> These materials inside this list will be counted as valid blocks for aircheck.
 ### radius: 10
+> Spawning radius from the current player location.
 ### chance: 1
+> Chance of spawning the entities.
