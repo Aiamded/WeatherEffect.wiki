@@ -12,7 +12,7 @@
       aircheck: true
       blocktypes:
         - AIR
-      type: FALLING_DUST
+      name: FALLING_DUST
       particledata: SAND
       delta-x: 2
       delta-y: 2
