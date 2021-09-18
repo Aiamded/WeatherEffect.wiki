@@ -1,4 +1,3 @@
-
   sandstorm:
     ticks: 1
     attempts: 2
@@ -13,16 +12,15 @@
       aircheck: true
       blocktypes:
         - AIR
-      types:
-        - FALLING_DUST
+      type: FALLING_DUST
       particledata: SAND
       delta-x: 2
       delta-y: 2
       delta-z: 2
       speed: 0
       count: 4
-      radius: 5
       force: true
+      radius: 5
       chances: 100
     effects:
       enabled: true
@@ -47,9 +45,11 @@
       enabled: false
       blockabovecheck: true
       entities-spawned-loggings: true
+      #https://purpur.pl3x.net/javadoc/org/bukkit/entity/EntityType.html
       entities:
         - ZOMBIE
         - SKELETON
+      #https://mcreator.net/wiki/entity-ids
       ##NBT implementation in progress.
       NBT:
         CanPickUpLoot:
@@ -69,4 +69,5 @@
         - AIR
         - CAVE_AIR
       radius: 10
+      #turned 0 to disable since the tickrate and attempts are too high even the chance = 1 still spawn to many entities
       chance: 1
